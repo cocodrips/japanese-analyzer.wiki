@@ -1,1 +1,1 @@
-[Rule samples](samples.md)
+### [Sample rules](Sample-rule)
